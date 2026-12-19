@@ -1,29 +1,274 @@
-body {
-  background-color: #fff3e0;
-  font-family: Arial, sans-serif;
-  text-align: center;
-}
-
-h1 {
-  color: #b71c1c;
-}
-
-ul {
-  list-style: none;
+* {
+  margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
-li {
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 10;
+}
+
+.logo {
+  color: #ffc107;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 24px;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 0 20px;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+              url("images/chef.png") center / cover no-repeat;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.hero p {
   font-size: 20px;
-  margin: 10px 0;
+  margin-bottom: 28px;
 }
 
-a {
-  display: inline-block;
+.btn {
   background-color: #25d366;
   color: white;
-  padding: 12px 24px;
+  padding: 14px 28px;
   border-radius: 8px;
   text-decoration: none;
   font-size: 18px;
+}
+
+.about {
+  padding: 80px 40px;
+  text-align: center;
+  background-color: #fff8e1;
+}
+
+.about h2 {
+  font-size: 36px;
+  color: #7f1d1d;
+  margin-bottom: 20px;
+}
+
+.about-text {
+  max-width: 700px;
+  margin: 0 auto 50px;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.feature {
+  background-color: white;
+  width: 280px;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.feature h3 {
+  color: #7f1d1d;
+  margin-bottom: 10px;
+}
+
+.menu {
+  padding: 80px 40px;
+  text-align: center;
+  background-color: white;
+}
+
+.menu h2 {
+  font-size: 36px;
+  color: #7f1d1d;
+  margin-bottom: 40px;
+}
+
+.menu-grid {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.dish {
+  width: 320px;
+  background-color: #fff8e1;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  padding-bottom: 20px;
+}
+
+.dish img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.dish h3 {
+  color: #7f1d1d;
+  margin: 16px 0 8px;
+}
+
+.dish p {
+  padding: 0 16px;
+  margin-bottom: 12px;
+}
+
+.price {
+  display: inline-block;
+  background-color: #7f1d1d;
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.gallery {
+  padding: 80px 40px;
+  text-align: center;
+  background-color: #fff8e1;
+}
+
+.gallery h2 {
+  font-size: 36px;
+  color: #7f1d1d;
+  margin-bottom: 40px;
+}
+
+.gallery-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery-grid img {
+  width: 360px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.contact {
+  padding: 80px 40px;
+  text-align: center;
+  background-color: white;
+}
+
+.contact h2 {
+  font-size: 36px;
+  color: #7f1d1d;
+  margin-bottom: 40px;
+}
+
+.contact-grid {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.contact-card {
+  background-color: #fff8e1;
+  width: 280px;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contact-card h3 {
+  color: #7f1d1d;
+  margin-bottom: 10px;
+}
+
+.footer {
+  background-color: #1c1917;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.footer-logo {
+  color: #ffc107;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.copyright {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #a8a29e;
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px 16px;
+  }
+
+  .navbar nav a {
+    margin: 0 8px;
+    font-size: 14px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .about,
+  .menu,
+  .gallery,
+  .contact {
+    padding: 60px 20px;
+  }
+
+  .gallery-grid img {
+    width: 100%;
+  }
 }
